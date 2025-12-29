@@ -91,5 +91,3 @@ It prioritizes **decision-making value over model hype**.
 
 If you’d like to discuss this project or similar work:
 **LinkedIn:** [www.linkedin.com/in/anurag-surve-b37291265](http://www.linkedin.com/in/anurag-surve-b37291265)
-* Add a **“What I learned” recruiter section**
-* Convert this into a **portfolio website project page**
